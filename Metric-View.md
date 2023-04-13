@@ -1,6 +1,6 @@
 ## Showcase
 
-[hoverOnPulsation-2023-04-04_12.23.20.webm](https://user-images.githubusercontent.com/66885975/229763598-a06a6e5f-3379-4d4d-82a2-cd3f8e367c0c.webm)
+![Metric View](https://user-images.githubusercontent.com/66885975/231702313-8f65c184-1684-4029-aa85-9f38507770d0.png)
 
 ## How to use
 
