@@ -8,4 +8,4 @@ The following is a list of features and the branches they are supported on.
 
 [[Outline]]: feature/outline, bundle/metrics+outline
 
-[[Vorlage]]: Vorlage
+[[Feature-Beschreibungs-Vorlage]]
