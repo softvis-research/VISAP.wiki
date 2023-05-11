@@ -1,6 +1,11 @@
 ## Showcase
 
-![Metric View](https://user-images.githubusercontent.com/66885975/231702313-8f65c184-1684-4029-aa85-9f38507770d0.png)
+![Metric View](https://github.com/softvis-research/VISAP/assets/66885975/67c6efa1-672f-44ad-9e5d-ee5e3a70f168)
+
+
+## Functional Description
+
+The Metric View feature allows 
 
 ## How to use
 
