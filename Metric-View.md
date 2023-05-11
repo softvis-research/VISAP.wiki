@@ -12,7 +12,7 @@ Metrics that should be applied to the visualization can be defined in metric lay
 
 ![A Metric Layer](https://github.com/softvis-research/VISAP/assets/66885975/0a49367d-6591-46aa-8d61-ec96356541b1)
 
-The layer applies a visual effect on all entities that have an amount of dynamic statements (``amountOfDynsta``) from 1 to 5. The visual effect mapped to this selection is called ``Pulsation``. One pulsation period lasts for 1000 ms and is given a scale factor of 3, meaning that the entities this layer applies to will triple in size.
+The layer applies a visual effect on all entities that have an amount of dynamic statements (``amountOfDynsta``) from 1 to 5. The visual effect mapped to this selection is called ``Pulsation``. One pulsation period lasts for 1000 ms and is given a scale factor of 3, so that the entities this layer applies to will up to triple in size.
 
 By pressing the ``Execute`` button, all currently active layers will be applied to the visualization, meaning that all entities that match any of the layers will be visually highlighted in the specified way.
 
