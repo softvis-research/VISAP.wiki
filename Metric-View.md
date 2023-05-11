@@ -20,6 +20,16 @@ Layers can be removed one at a time by pressing the ``X`` to their very right. A
 
 The Metric View feature comes with three pre-configured views which can be selected from the ``Select View`` dropdown menu. In addition, a current selection of metric layers can be downloaded as a text file using the ``Download View Config`` button. This text file can be added as a pre-configured view by pasting it into the controllerConfig of the file ``ui/scripts/Metric/MetricController.js``.
 
+## Technical Description
+
+The implementation of this feature required changes in both the generator and the UI. In the generator, the new metrics were added in the files ``generator/src/main/java/org/visap/generator/abap/AMetaDataMap.java`` and ``generator/src/main/java/org/visap/generator/abap/enums/SAPNodeProperties.java`` to write extracted metrics of the input CSV files to the generated ``metaData.json`` file.
+
+Required jQWidgets libraries and styles were imported in ``ui/index.html``. The most notable changes were made in the ``ui/scripts/Metric`` folder, where many new files have been created, including a new controller ``MetricController.js`` containing the feature logic, a DOM helper ``DomHelper.js`` for building the UI, and ``MetricLayer.js`` for modelling individual layers.
+
+Since most metrics do not apply to all entity types, a mapping of applicability has been added to the ``ui/scripts/Model.js`` file.
+
+Lastly, a new setup has been created under ``ui/setups/metrics.js`` to show off the Metric View feature.
+
 ## How to use
 
 Access the Metric View through the metrics setup, and ensure that the model contains metrics data by executing the LoaderStep and AFrameExporterStep on appropriate CSV input files. You can find an example file set under generator/input/metricViewExample.
