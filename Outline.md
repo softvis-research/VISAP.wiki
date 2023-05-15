@@ -2,10 +2,16 @@
 
 ![Outline](https://user-images.githubusercontent.com/66885975/231703492-7d6252e1-aa23-43d8-a75e-da9f2968870c.png)
 
-## How to use
+## Functional Description
 
-The outline feature can be enabled by setting ``outline=true`` in the Features.properties file. After enabling the feature, newly generated models will have an outline around their buildings.
+The outline feature draws an outline around the buildings. This makes it easier to distinguish the buildings from each other, especially when they are very close to each other, for example when they are being scaled by the Metrics feature.
 
-## Limitations
+Outlines are only being drawn around box-shaped buildings.
 
-An outline is currently only being generated around boxes. In addition, the outline entity around an element currently has the same ID as the element. This duplication enables seamless integration with the hover controller, but may result in other issues.
+## Technical Description
+
+The outline feature is implemented in the generator. A new function ``drawOutline()`` has been created under ``generator/src/main/java/org/visap/generator/model/AFrameExporter.java``. This function takes an element as input and returns a variable called ``builder``. ``builder`` is a string that represents an A-Frame ``a-entity`` HTML element. This ``a-entity`` holds twelve lines that represent a cuboid around the input element. Each ``a-entity`` is given the same ID as the element surrounding it. This enables seamless integration with the HoverController.
+
+## Configuration
+
+The outline feature is disabled by default. It can be enabled under generator/properties/Features.properties, or generator/user-properties/Features.properties if you prefer your configuration ignored by Git. After enabling the feature, executing the AFrameExporterStep will now also draw outlines around each applicable element.
