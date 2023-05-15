@@ -30,6 +30,30 @@ Since most metrics do not apply to all entity types, a mapping of applicability 
 
 Lastly, a new setup has been created under ``ui/setups/metrics.js`` to show off the Metric View feature.
 
+### New events
+
+No new events have been added in ``ui/scripts/Events.js``. However, the MetricController binds click events to the new buttons the metrics feature brings with it, as well as a change event that is fired whenever the view is changed in the dropdown menu.
+
+### Configuration
+
+No new configuration was added in the generator. In the UI, the controller config can be used to specify the available metrics, mappings, and views. By default, all metrics and mappings are enabled. They can be limited by specifying them in the controllers array of the setup like so:
+
+```js
+{
+    name: "metricController",
+    metrics: [
+        metrics.numberOfStatements,
+        metrics.dateOfCreation,
+    ],
+    mappings: [
+        mappings.color,
+        mappings.colorGradient,
+    ],
+},
+```
+
+In this example, the only available metrics will be numberOfStatements and dateOfCreation, and the only available mappings will be color and colorGradient.
+
 ## How to use
 
 Access the Metric View through the metrics setup, and ensure that the model contains metrics data by executing the LoaderStep and AFrameExporterStep on appropriate CSV input files. You can find an example file set under generator/input/metricViewExample.
