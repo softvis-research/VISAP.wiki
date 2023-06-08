@@ -18,6 +18,6 @@ The Curved Connectors feature can be enabled or disabled as part of the controll
 
 ## Test Case
 
-Model: ``example``
+This feature can be tested using the ``relations`` setup under ``ui/setups/relations.js`` and the ``example`` model under ``ui/model/example``.
 
-Setup: ``relations.js``
+http://127.0.0.1:8080/ui/?setup=relations&model=example
