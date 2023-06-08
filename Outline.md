@@ -18,4 +18,4 @@ The outline feature is disabled by default. It can be enabled under ``generator/
 
 ## Test Case
 
-After enabling the Outline feature, execute the generator with ``generator/input/Example`` as the input folder specified in the configuration. The generated ``model.html`` contains the outlines
+After enabling the Outline feature, execute the generator with ``generator/input/Example`` as the input folder specified in the configuration. The generated ``model.html`` contains the outlines.
