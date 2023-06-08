@@ -14,4 +14,8 @@ The outline feature is implemented in the generator. A new function ``drawOutlin
 
 ## Configuration
 
-The outline feature is disabled by default. It can be enabled under generator/properties/Features.properties, or generator/user-properties/Features.properties if you prefer your configuration ignored by Git. After enabling the feature, executing the AFrameExporterStep will now also draw outlines around each applicable element.
+The outline feature is disabled by default. It can be enabled under ``generator/properties/Features.properties``, or ``generator/user-properties/Features.properties`` if you prefer your configuration ignored by Git. After enabling the feature, executing the AFrameExporterStep will now also draw outlines around each applicable element.
+
+## Test Case
+
+After enabling the Outline feature, execute the generator with ``generator/input/Example`` as the input folder specified in the configuration. The generated ``model.html`` contains the outlines
