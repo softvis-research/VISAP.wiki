@@ -54,6 +54,6 @@ No new configuration was added in the generator. In the UI, the controller confi
 
 In this example, the only available metrics will be numberOfStatements and dateOfCreation, and the only available mappings will be color and colorGradient.
 
-## How to use
+## Test Case
 
 Access the Metric View through the metrics setup, and ensure that the model contains metrics data by executing the LoaderStep and AFrameExporterStep on appropriate CSV input files. You can find an example file set under generator/input/metricViewExample.
