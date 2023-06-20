@@ -10,4 +10,8 @@ The concept resolves around creating two main disctricts: the Data-Dictionary di
 
 ## Configuration
 
-The DDIC feature is initally disabled but can be activated within the ``generator/properties/Features.properties``. Additionally, it is essential to modify the input folder from ``input/Example/`` to ``input/ddicExample`` in ``generator/properties/Setup.properties``.
+The DDIC feature is initally disabled but can be activated within the ``generator/properties/Features.properties``. Additionally, it is essential to modify the input folder from ``input/Example/`` to ``input/ddicExample`` in ``generator/properties/Setup.properties``. After enabling the feature, executing the generator will also draw the DDIC elements.
+
+## Test Case
+
+This feature can be tested, executing the LoaderStep and AframeExporterStep. The resulting files, ``model.html`` and ``metaData.json``, will contain the newly generated DDIC elements.
