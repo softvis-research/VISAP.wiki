@@ -8,4 +8,6 @@ This feature allows users to visually represent Data-Dictionary-Elements as buil
 
 The concept resolves around creating two main disctricts: the Data-Dictionary disctrict, acting as the centralized hub for defining data objects such as data elements, domains and structures. The Tables dictrict, specifically designated for important data storage objects- tables. The Tables dictrict encompasses all tables included in the package, along with their corresponding table and view structures, providing a cohesive representation of the data architecture.
 
-## Technical Description
+## Configuration
+
+The DDIC feature is initally disabled but can be activated within the ``generator/properties/Features.properties``. Additionally, it is essential to modify the input folder from ``input/Example/`` to ``input/ddicExample`` in ``generator/properties/Setup.properties``.
