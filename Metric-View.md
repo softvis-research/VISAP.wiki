@@ -1,6 +1,6 @@
 ## Showcase
 
-![Metric View](https://github.com/softvis-research/VISAP/assets/66885975/67c6efa1-672f-44ad-9e5d-ee5e3a70f168)
+![Metric View](https://github.com/softvis-research/VISAP/assets/66885975/51d90d2e-eb89-4926-a34e-4da82d96b3cc)
 
 ## Functional Description
 
@@ -8,11 +8,11 @@ The Metric View feature allows a user to highlight entities, represented by buil
 
 ![Available metrics per entity type](https://github.com/softvis-research/VISAP/assets/66885975/bb380c39-43d8-420a-84b3-1f30eb7f18c0)
 
-Metrics that should be applied to the visualization can be defined in metric layers, as seen at the bottom of the screenshot in the [Showcase](#showcase) section. Each layer contains a metric, an upper and lower bound for that metric, and a mapping to a visual effect. Based on the type of visual effect, additional parameters for scale and/or period may need to be specified. For example, the second metric layer looks as follows:
+Metrics that should be applied to the visualization can be defined in metric layers, as seen at the bottom of the screenshot in the [Showcase](#showcase) section. Each layer contains a metric, an upper and lower bound for that metric, and a mapping to a visual effect. Based on the type of visual effect, additional parameters for scale and/or period may need to be specified.
 
-![A Metric Layer](https://github.com/softvis-research/VISAP/assets/66885975/0a49367d-6591-46aa-8d61-ec96356541b1)
+![A Metric Layer](https://github.com/softvis-research/VISAP/assets/66885975/b1404f08-32c0-4ab3-8f37-007dc97a53ce)
 
-The layer applies a visual effect on all entities that have an amount of dynamic statements (``amountOfDynsta``) from 1 to 5. The visual effect mapped to this selection is called ``Pulsation``. One pulsation period lasts for 1000 ms and is given a scale factor of 3, so that the entities this layer applies to will up to triple in size.
+The layer above applies a visual effect on all entities that have an amount of Dynamic Statements from 1 to 5. The visual effect mapped to this selection is called ``Pulsation``. One pulsation period lasts for 1000 ms and is given a scale factor of 3, so that the entities this layer applies to will up to triple in size.
 
 By pressing the ``Execute`` button, all currently active layers will be applied to the visualization, meaning that all entities that match any of the layers will be visually highlighted in the specified way.
 
