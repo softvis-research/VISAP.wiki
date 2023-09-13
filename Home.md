@@ -4,10 +4,14 @@ The following pages will provide information about specific features of the proj
 
 The following is a list of features and the branches they are supported on.
 
-[[Metric View]]: feature/metrics, bundle/metrics+outline
+[[Metric View]]
 
-[[Outline]]: feature/outline, bundle/metrics+outline
+[[Outline]] 
 
-[[Curved Connectors]]: feature/curved-connectors
+[[Curved Connectors]]:
+
+[[DDIC]]
+
+[[Hover]]
 
 [[Feature-Beschreibungs-Vorlage]]
