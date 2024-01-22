@@ -1,6 +1,6 @@
 ## Showcase
 
-![Recursive incoming and outgoing relations of a single element](https://github.com/softvis-research/VISAP/assets/5814184/c5571bec-be93-4add-a284-99353c69accf)
+![Recursive bidirectional relations](https://github.com/softvis-research/VISAP/assets/5814184/c5571bec-be93-4add-a284-99353c69accf)
 
 ## Functional Description
 
