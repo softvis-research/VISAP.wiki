@@ -15,3 +15,5 @@ The core of the implementation is in the file ``ui/scripts/Relation/RelationCont
 ## Configuration
 
 The dedicated setup ``ui/setups/relations-bidire.js`` was created to showcase the feature.
+
+The connectors for relations of either direction can be enabled/disabled separately with the options ``enableOutgoingConnectors`` and ``enableIncomingConnectors`` (both Boolean). The color for the connectors can be set separately with the options ``outgoingConnectorColor`` and ``incomingConnectorColor`` (both {r: 0-1, g: 0-1, b: 0-1}). The option ``connectorColor`` is made obsolete and no longer used.
