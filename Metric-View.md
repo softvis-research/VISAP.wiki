@@ -54,6 +54,25 @@ No new configuration was added in the generator. In the UI, the controller confi
 
 In this example, the only available metrics will be numberOfStatements and dateOfCreation, and the only available mappings will be color and colorGradient.
 
+## Adding New Metrics Procedure
+
+1. **In the Generator**
+
+- Add the attribute name as it appears in the graph database to the `SAPNodeProperties` class.
+- Map the desired names in the JSON file to the attributes from `SAPNodeProperties` along with their output formats in the `AMetaDataMap` class. <br>
+  This ensures that the frontend works only with the names from the JSON files.
+
+2. **In the UI** 
+
+- scripts/Model.js <br> 
+ In the `setMetrics` method, specify the names of the new attributes in the list.
+- Metric/Constants.js <br>
+  Register the new properties introduced in the previous step with their desired names in a drop-down menu.
+- Metric/DomHelper.js <br>
+  In the `metricSelectionDropDownSelected` method, specify the type of input expected in the From and To text fields for each property.
+- Metric/MetricController.js <br>
+  In the `controllerConfig` object, under the `metrics` property, repeat the new attributes to ensure that they are not filtered out.
+
 ## Test Case
 
 Access the Metric View through the metrics setup, and ensure that the model contains metrics data by executing the LoaderStep and AFrameExporterStep on appropriate CSV input files. You can find an example file set under generator/input/metricViewExample.
