@@ -9,4 +9,5 @@ _Note: As roads can converge and, furthermore, are inherently bidirectional, ind
 
 How lanes are to be interpreted: 
 * The right-hand lane (green) shows all isCalled relationships, i.e. the source code objects that the selected object actively calls. 
-* The left lane (magenta) shows the path to all source code objects that call the selected source code object, i.e. the isCalled relationship. * If there are both left and right lanes to a source code object, this indicates a bidirectional relationship.
+* The left lane (magenta) shows the path to all source code objects that call the selected source code object, i.e. the isCalled relationship.
+* If there are both left and right lanes to a source code object, this indicates a bidirectional relationship.
