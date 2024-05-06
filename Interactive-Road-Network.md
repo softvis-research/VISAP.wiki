@@ -23,3 +23,11 @@ generator/src/main/java/org/visap/generator/metaphors/metropolis/layouts/road/ne
 
 * Export of the network for transfer to the presentation layer (UI) in DTO: _roads.json_
 generator/src/main/java/org/visap/generator/export/features/roads
+
+**Highlighting:** The highlight feature for displaying road lanes for specific call relationships is located in the UI system section, as it is interactive. The UI receives the DTO _roads.json_ from the Generator system part. This DTO is processed as follows:
+
+1. A dedicated model structures the DTO into an optimized format for further operations
+(ui/scripts/RoadModel.js)
+2. A controller for the road network triggers logic by interaction 
+(ui/scripts/RoadHighlight/RoadHighlightController.js) 
+3. A helper is called by the controller, which encapsulates the entire business and display logic for the road lanes (ui/scripts/RoadHighlight/ParallelColorStripesHelper.js) 
