@@ -35,3 +35,6 @@ The highlight feature for displaying road lanes for specific call relationships 
 2. A controller for the road network triggers logic by interaction 
 (ui/scripts/RoadHighlight/RoadHighlightController.js) 
 3. A helper is called by the controller, which encapsulates the entire business and display logic for the road lanes (ui/scripts/RoadHighlight/ParallelColorStripesHelper.js) 
+
+## Test Case
+The road highlight controller is enabled in the roads setup under ui/setups/road.js and works with the example model under ui/model/example. It also works in the master setup (ui/setups/master).
